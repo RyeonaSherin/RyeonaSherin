@@ -19,16 +19,8 @@
 - Learning AI integration in web development
 - Improving problem-solving and DSA skills
 
-## 📌 Featured Projects
-- 🛍️ LuxeWear – E-commerce Website
-- 🏥 Hospital Management System
-- 🌦️ Weather App
-- 📰 BizNews – News Website
-- 📝 To-Do List Application
-
 ## 📫 Connect with Me
 - 💼 LinkedIn: [https://www.linkedin.com/in/your-linkedin](https://www.linkedin.com/in/ryeona-sherin-62b32230a)
 - 📧 Email: ryeonasherin13@gmail.com
 
----
 ⭐ Thanks for visiting my profile! Feel free to check out my repositories and connect with me.
