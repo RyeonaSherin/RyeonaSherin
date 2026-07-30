@@ -1,16 +1,34 @@
-## Hi there 👋
+# Hi there, I'm Ryeona Sherin 👋
 
-<!--
-**RyeonaSherin/RyeonaSherin** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Full Stack Web Developer passionate about building responsive and user-friendly web applications.
 
-Here are some ideas to get you started:
+## 👩‍💻 About Me
+- 🎓 B.Tech Information Technology Student
+- 💻 Passionate about Full Stack Web Development
+- 🚀 Love building real-world projects and learning new technologies
+- 🌱 Currently exploring AI-powered web applications
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tech Stack
+- **Frontend:** HTML, CSS, JavaScript, React, Bootstrap
+- **Backend:** Node.js, Express.js, PHP
+- **Database:** MySQL, MongoDB
+- **Tools:** Git, GitHub, VS Code, Figma
+
+## 🚀 Current Focus
+- Building Full Stack web applications
+- Learning AI integration in web development
+- Improving problem-solving and DSA skills
+
+## 📌 Featured Projects
+- 🛍️ LuxeWear – E-commerce Website
+- 🏥 Hospital Management System
+- 🌦️ Weather App
+- 📰 BizNews – News Website
+- 📝 To-Do List Application
+
+## 📫 Connect with Me
+- 💼 LinkedIn: https://www.linkedin.com/in/your-linkedin
+- 📧 Email: your-email@example.com
+
+---
+⭐ Thanks for visiting my profile! Feel free to check out my repositories and connect with me.
