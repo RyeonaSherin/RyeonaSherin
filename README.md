@@ -27,8 +27,8 @@
 - 📝 To-Do List Application
 
 ## 📫 Connect with Me
-- 💼 LinkedIn: https://www.linkedin.com/in/your-linkedin
-- 📧 Email: your-email@example.com
+- 💼 LinkedIn: [https://www.linkedin.com/in/your-linkedin](https://www.linkedin.com/in/ryeona-sherin-62b32230a)
+- 📧 Email: ryeonasherin13@gmail.com
 
 ---
 ⭐ Thanks for visiting my profile! Feel free to check out my repositories and connect with me.
